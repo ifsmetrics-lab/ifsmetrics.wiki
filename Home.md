@@ -1,4 +1,4 @@
-![IFSMetrics](https://github.com/ifsmetrics-lab/ifsmetrics/blob/master/IFSMetrics-logo-ext.png)
+![IFSMetrics](images/IFSMetrics-logo-ext.png)
 
 ## Introduction
 *IFSMetrics* is a package containing modules whereby you can build intuitionistic fuzzy sets (IFSs) from real-world data, perform similarity comparisons between those IFSs and generate a comprehensive report with the results of such comparisons. As such, *IFSMetrics* aims for the design of similarity measures that perform reliable comparisons between IFSs.
@@ -24,4 +24,8 @@ In the current version of IFSMetrics, IFSs are derived from the RCV1-v2 dataset:
 
 ## Further reading
 
-- [Getting started](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/getting-started)
+- [Getting started](Getting-Started.md)
+- IFSBuilder Tutorials
+  - [How to configure the scenarios, categories and parameters that will be used during a building process](How-To-Configure-A-Building-Process.md)
+  - [How to perform a building process with MonoDevelop](How-To-Perform-A-Building-Process-With-MonoDevelop.md)
+  
