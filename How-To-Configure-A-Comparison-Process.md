@@ -178,4 +178,4 @@ The steps to create (or modify) the experiment-configuration file are as follows
 
 10.  Replace `<ReferencesFile/>` in the experiment-configuration file with the path of the file where the references of the similarity measures used during the comparison process will be stored. For example: `<ReferencesFile>/home/output/references.xml</ReferencesFile>`.
 
-11. Replace `<WorkingDir/>` in the experiment-configuration file with a directory where the log of a building process and other temporal files will be stored.
+11. Replace `<WorkingDir/>` in the experiment-configuration file with a directory where the log of a comparison process and other temporal files will be stored.

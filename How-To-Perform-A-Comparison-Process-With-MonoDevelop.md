@@ -2,7 +2,7 @@
 
 ### How to perform a comparison process with MonoDevelop
 
-To perform a comparison with MonoDevelop you can follow these steps:
+To perform a comparison process with MonoDevelop you can follow these steps:
 
 1. Open the solution file
 `IFSMetrics.sln` with [MonoDevelop](http://www.MonoDevelop.com).
