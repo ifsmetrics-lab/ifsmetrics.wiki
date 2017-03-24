@@ -31,6 +31,7 @@ In the current version of IFSMetrics, IFSs are derived from the RCV1-v2 dataset:
 - IFSComparer Tutorials
   - [How to configure the scenarios, categories and similarity measures that will be used during a comparison  process](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/How-To-Configure-A-Comparison-Process)
   - [How to perform a comparison process with MonoDevelop](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/How-To-Perform-A-Comparison-Process-With-MonoDevelop)
+  - [How to develop a new similarity measure](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/How-To-Develop-A-New-Similarity-Measure)
 - IFSSimReporter Tutorials
   - [How to configure the reporting preferences that will be used during a reporting process](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/How-To-Configure-A-Reporting-Process)
   - [How to perform a reporting process with MonoDevelop](https://github.com/ifsmetrics-lab/ifsmetrics/wiki/How-To-Perform-A-Reporting-Process-With-MonoDevelop)
